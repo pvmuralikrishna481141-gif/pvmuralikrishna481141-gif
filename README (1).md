@@ -77,7 +77,7 @@ I'm a pre-final-year Computer Science Engineering student at **Vignan's Lara Ins
 ## 🎓 Experience & Education
 
 - **AI & Machine Learning Intern**, Edunet Foundation (in collaboration with AICTE), Jan–Feb 2026: built a student fitness platform with an AI assistant for guidance and diet recommendations
-- **B.Tech in Computer Science Engineering**, Vignan's Lara Institute of Science & Technology, 2023–2027
+- **B.Tech in Computer Science Engineering**, Vignan's Lara Institute of Science & Technology on the year 2023–2027
 
 ---
 
